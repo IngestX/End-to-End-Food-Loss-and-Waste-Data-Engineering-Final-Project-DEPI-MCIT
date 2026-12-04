@@ -11,7 +11,7 @@ Raw CSV datasets are published through a PySpark producer into **Apache Kafka**,
 
 ## System Architecture
 
-![IngestX Big Data ELT Pipeline Architecture](docs/general_architecture_final.png)
+![IngestX Big Data ELT Pipeline Architecture](docs/Architecture.png)
 
 ## Dimensional Model (Gold Galaxy Schema)
 
