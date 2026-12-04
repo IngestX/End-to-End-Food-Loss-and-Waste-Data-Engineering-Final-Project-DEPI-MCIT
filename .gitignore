@@ -1,0 +1,36 @@
+# Secrets & environment
+/.env
+*.env.local
+!env_files/
+!env_files/**
+
+# Python & OS caches
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.Trash-*/
+.DS_Store
+Thumbs.db
+
+# Raw FAO datasets (large files, not tracked in Git)
+volumes/data/raw/
+
+# Silver Parquet backup (large files, not tracked in Git)
+volumes/data/backup/
+
+# Development notebooks
+volumes/notebooks/*
+!volumes/notebooks/.gitkeep
+
+# HDFS NameNode & JournalNode runtime metadata
+volumes/master1/namenode/*
+!volumes/master1/namenode/.gitkeep
+volumes/master2/namenode/*
+!volumes/master2/namenode/.gitkeep
+volumes/jn1/*
+!volumes/jn1/.gitkeep
+
+# Airflow runtime logs & generated passwords
+volumes/airflow/logs/
+volumes/airflow/*.generated

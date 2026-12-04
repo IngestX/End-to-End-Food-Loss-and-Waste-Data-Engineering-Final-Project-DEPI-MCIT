@@ -1,0 +1,186 @@
+cpc_code,commodity,suggested_fbs_item_code,suggested_fbs_item,suggestion,fbs_item_code,fbs_item,match_type,note
+0111,Wheat,2511,Wheat and products,exact_name,2511,Wheat and products,exact,
+0112,Maize (corn),2514,Maize and products,exact_name,2514,Maize and products,exact,
+0113,Rice,2807,Rice and products,exact_name,2807,Rice and products,exact,
+0114,Sorghum,2518,Sorghum and products,exact_name,2518,Sorghum and products,exact,
+0115,Barley,2513,Barley and products,exact_name,2513,Barley and products,exact,
+0116,Rye,2515,Rye and products,exact_name,2515,Rye and products,exact,
+0117,Oats,2516,Oats,exact_name,2516,Oats,exact,
+0118,Millet,2517,Millet and products,exact_name,2517,Millet and products,exact,
+01191,Triticale,,,,2520,"Cereals, other",manual,
+01192,Buckwheat,,,,2520,"Cereals, other",manual,
+01193,Fonio,,,,2520,"Cereals, other",manual,
+01194,Quinoa,,,,2520,"Cereals, other",manual,
+01195,Canary seed,,,,2520,"Cereals, other",manual,
+01199.02,Mixed grain,,,,2520,"Cereals, other",manual,
+01199.90,Cereals n.e.c.,,,,2520,"Cereals, other",manual,
+01199.90,Other cereals n.e.,,,,2520,"Cereals, other",manual,
+01211,Asparagus,,,,2605,"Vegetables, other",manual,
+01212,Cabbages,,,,2605,"Vegetables, other",manual,
+01213,Cauliflowers and broccoli,,,,2605,"Vegetables, other",manual,
+01214,Lettuce and chicory,,,,2605,"Vegetables, other",manual,
+01215,Spinach,,,,2605,"Vegetables, other",manual,
+01216,Artichokes,,,,2605,"Vegetables, other",manual,
+01221,Watermelons,,,,2625,"Fruits, other",manual,
+01229,Cantaloupes and other melons,,,,2625,"Fruits, other",manual,
+01231,"Chillies and peppers, green (<i>Capsicum</i> spp. and <i>Pimenta</i> spp.)",,,,2605,"Vegetables, other",manual,green chillies are vegetables in FBS
+01231,"Chillies and peppers, green (Capsicum spp. and Pimenta spp.)",,,,2605,"Vegetables, other",manual,green chillies are vegetables in FBS
+01232,Cucumbers and gherkins,,,,2605,"Vegetables, other",manual,
+01233,Eggplants (aubergines),,,,2605,"Vegetables, other",manual,
+01234,Tomatoes,2601,Tomatoes and products,exact_name,2601,Tomatoes and products,exact,
+01235,"Pumpkins, squash and gourds",,,,2605,"Vegetables, other",manual,
+01239.01,Okra,,,,2605,"Vegetables, other",manual,
+01241.90,"Other beans, green",,,,2605,"Vegetables, other",manual,
+01242,"Peas, green",,,,2605,"Vegetables, other",manual,green peas are a vegetable; FBS Peas (2547) is dry peas
+01243,"Broad beans and horse beans, green",,,,2605,"Vegetables, other",manual,
+01251,Carrots and turnips,,,,2605,"Vegetables, other",manual,
+01252,Green garlic,,,,2605,"Vegetables, other",manual,
+01253.01,"Onions and shallots, green",,,,2602,Onions,manual,green onions/shallots fall under FBS Onions
+01253.02,"Onions and shallots, dry (excluding dehydrated)",,,,2602,Onions,manual,
+01270,Mushrooms and truffles,,,,2605,"Vegetables, other",manual,
+01290.01,Green corn (maize),,,,2605,"Vegetables, other",manual,
+01290.90,"Other vegetables, fresh n.e.",,,,2605,"Vegetables, other",manual,
+01290.90,"Other vegetables, fresh n.e.c.",,,,2605,"Vegetables, other",manual,
+01311,Avocados,,,,2625,"Fruits, other",manual,
+01312,Bananas,2615,Bananas,exact_name,2615,Bananas,exact,
+01313,Plantains and cooking bananas,,,,2616,Plantains,manual,
+01313,Plantains and others,,,,2616,Plantains,manual,
+01314,Dates,2619,Dates,exact_name,2619,Dates,exact,
+01315,Figs,,,,2625,"Fruits, other",manual,
+01316,"Mangoes, guavas and mangosteens",,,,2625,"Fruits, other",manual,"FBS puts mango/guava under Fruits, other"
+01316,"Mangoes, guavas, mangosteens",,,,2625,"Fruits, other",manual,"FBS puts mango/guava under Fruits, other"
+01317,Papayas,,,,2625,"Fruits, other",manual,
+01318,Pineapples,2618,Pineapples and products,exact_name,2618,Pineapples and products,exact,
+01319,"Other tropical and subtropical fruits, n.e.c.",,,,2625,"Fruits, other",manual,
+01321,Pomelos and grapefruits,,,,2613,Grapefruit and products,manual,
+01322,Lemons and limes,,,,2612,"Lemons, Limes and products",manual,
+01323,Oranges,,,,2611,"Oranges, Mandarines",manual,
+01324,"Tangerines, mandarins, clementines",,,,2611,"Oranges, Mandarines",manual,
+01329,"Other citrus fruit, n.e.c.",,,,2614,"Citrus, Other",manual,
+01330,Grapes,2620,Grapes and products (excl wine),exact_name,2620,Grapes and products (excl wine),exact,
+01341,Apples,2617,Apples and products,exact_name,2617,Apples and products,exact,
+01342.01,Pears,,,,2625,"Fruits, other",manual,
+01342.02,Quinces,,,,2625,"Fruits, other",manual,
+01343,Apricots,,,,2625,"Fruits, other",manual,
+01344.02,Cherries,,,,2625,"Fruits, other",manual,
+01345,Peaches and nectarines,,,,2625,"Fruits, other",manual,
+01346,Plums and sloes,,,,2625,"Fruits, other",manual,
+01349.10,Other pome fruits,,,,2625,"Fruits, other",manual,
+01352,Kiwi fruit,,,,2625,"Fruits, other",manual,
+01353.01,Raspberries,,,,2625,"Fruits, other",manual,
+01354,Strawberries,,,,2625,"Fruits, other",manual,
+01355.01,Blueberries,,,,2625,"Fruits, other",manual,
+01355.02,Cranberries,,,,2625,"Fruits, other",manual,
+01359.90,"Other fruits, n.e.c.",,,,2625,"Fruits, other",manual,
+01372,"Cashew nuts, in shell",,,,2551,Nuts and products,manual,
+01374,"Hazelnuts, in shell",,,,2551,Nuts and products,manual,
+01376,"Walnuts, in shell",,,,2551,Nuts and products,manual,
+01379.01,Areca nuts,,,,2551,Nuts and products,manual,"areca nut, closest FBS item is Nuts; review"
+0141,Soya beans,,,,2555,Soyabeans,manual,
+0142,"Groundnuts, excluding shelled",,,,2552,Groundnuts,manual,
+0143,Cottonseed,2559,Cottonseed,exact_name,2559,Cottonseed,exact,
+01441,Linseed,,,,2570,"Oilcrops, Other",manual,
+01442,Mustard seed,,,,2558,Rape and Mustardseed,manual,
+01443,Rape or colza seed,,,,2558,Rape and Mustardseed,manual,
+01443,Rapeseed or colza seed,,,,2558,Rape and Mustardseed,manual,
+01444,Sesame seed,2561,Sesame seed,exact_name,2561,Sesame seed,exact,
+01445,Sunflower seed,2557,Sunflower seed,exact_name,2557,Sunflower seed,exact,
+01446,Safflower seed,,,,2570,"Oilcrops, Other",manual,
+01448,Poppy seed,,,,2570,"Oilcrops, Other",manual,
+01450,Olives,2563,Olives (including preserved),exact_name,2563,Olives (including preserved),exact,
+01460,"Coconuts, in shell",,,,2560,Coconuts - Incl Copra,manual,
+01491.01,Oil palm fruit,,,,,,none,"Oil palm fruit: primary crop, FBS only has palm oil/kernels (derived)"
+01492,Copra,,,,2560,Coconuts - Incl Copra,manual,
+01510,Potatoes,2531,Potatoes and products,exact_name,2531,Potatoes and products,exact,
+01520.01,"Cassava, fresh",,,,2532,Cassava and products,manual,
+01520.02,"Cassava, dry",,,,2532,Cassava and products,manual,
+01530,Sweet potatoes,2533,Sweet potatoes,exact_name,2533,Sweet potatoes,exact,
+01540,Yams,2535,Yams,exact_name,2535,Yams,exact,
+01550,Taro,,,,2534,"Roots, Other",manual,
+01591,Yautia,,,,2534,"Roots, Other",manual,
+01599.10,"Edible roots and tubers with high starch or inulin content, n.e., fresh",,,,2534,"Roots, Other",manual,
+01599.20,"Edible roots and tubers with high starch or inulin content, n.e.c., dry",,,,2534,"Roots, Other",manual,
+01640,Cocoa beans,2633,Cocoa Beans and products,exact_name,2633,Cocoa Beans and products,exact,
+01651,"Pepper (<i>Piper</i> spp.), raw",,,,2640,Pepper,manual,
+01652,"Chillies and peppers, dry (<i>Capsicum</i> spp., <i>Pimenta</i> spp.), raw",,,,2641,Pimento,manual,dry chillies = FBS Pimento
+01654,"Anise, badian, coriander, cumin, caraway, fennel and juniper berries, raw",,,,2645,"Spices, Other",manual,
+01699,"Other stimulant, spice and aromatic crops, n.e.c.",,,,2645,"Spices, Other",manual,
+01701,"Beans, dry",,,,2546,Beans,manual,
+01702,"Broad beans and horse beans, dry",,,,2549,"Pulses, Other and products",manual,
+01703,"Chick peas, dry",,,,2549,"Pulses, Other and products",manual,
+01704,"Lentils, dry",,,,2549,"Pulses, Other and products",manual,
+01705,"Peas, dry",,,,2547,Peas,manual,
+01706,"Cow peas, dry",,,,2549,"Pulses, Other and products",manual,
+01707,"Pigeon peas, dry",,,,2549,"Pulses, Other and products",manual,
+01708,"Bambara beans, dry",,,,2549,"Pulses, Other and products",manual,
+01709.02,Lupins,,,,2549,"Pulses, Other and products",manual,
+01709.90,Other pulses n.e.c.,,,,2549,"Pulses, Other and products",manual,
+01709.90,Pulses n.e.,,,,2549,"Pulses, Other and products",manual,
+01801,Sugar beet,2537,Sugar beet,exact_name,2537,Sugar beet,exact,
+01802,Sugar cane,2536,Sugar cane,exact_name,2536,Sugar cane,exact,
+01919.08,"Swedes, for forage",,,,,,none,"Forage crop, not a food item"
+01919.92,"Other legumes, for forage",,,,,,none,"Forage crop, not a food item"
+01921.01,"Seed cotton, unginned",,,,,,none,"Fibre crop (seed cotton), not food"
+01929.05,"Sisal, raw",,,,,,none,"Fibre crop (sisal), not food"
+01930.01,"Peppermint, spearmint",,,,,,none,"Mint, no FBS item"
+02111,Cattle,,,,,,none,"Live animal, not an FBS food item"
+02121.01,Camels,,,,,,none,"Live animal, not an FBS food item"
+02122,Sheep,,,,,,none,"Live animal, not an FBS food item"
+02123,Goats,,,,,,none,"Live animal, not an FBS food item"
+02151,Chickens,,,,,,none,"Live animal, not an FBS food item"
+02211,Raw milk of cattle,,,,2848,Milk - Excluding Butter,manual,"2848, not the group total 2948"
+02291,Raw milk of sheep,,,,2848,Milk - Excluding Butter,manual,
+02292,Raw milk of goats,,,,2848,Milk - Excluding Butter,manual,
+0231,"Hen eggs in shell, fresh",,,,2744,Eggs,manual,"2744, not the group total 2949"
+02910,Natural honey,,,,2745,Honey,manual,
+02920,"Snails, fresh, chilled, frozen, dried, salted or in brine, except sea snails",,,,,,none,"Land snails, no FBS item"
+21111.01,"Meat of cattle with the bone, fresh or chilled",,,,2731,Bovine Meat,manual,
+21111.01,"Meat of cattle, fresh or chilled",,,,2731,Bovine Meat,manual,
+21113.01,"Meat of pig with the bone, fresh or chilled",,,,2733,Pigmeat,manual,
+21113.01,"Meat of pig, fresh or chilled",,,,2733,Pigmeat,manual,
+21115,"Meat of sheep, fresh or chilled",,,,2732,Mutton & Goat Meat,manual,
+21116,"Meat of goat, fresh or chilled",,,,2732,Mutton & Goat Meat,manual,
+21116i,"Meat of goat, fresh or chilled (indigenous)",,,,2732,Mutton & Goat Meat,manual,
+21121,"Meat of chickens, fresh or chilled",,,,2734,Poultry Meat,manual,
+21181,"Pig meat, cuts, salted, dried or smoked (bacon and ham)",,,,2733,Pigmeat,manual,
+21319.01,"Sweet corn, frozen",,,,2605,"Vegetables, other",manual,
+21393.90,"Vegetables, dehydrated",,,,2605,"Vegetables, other",manual,
+21397.01,Canned mushrooms,,,,2605,"Vegetables, other",manual,
+21399.03,"Sweet corn, prepared or preserved",,,,2605,"Vegetables, other",manual,
+21412,"Plums, dried",,,,2625,"Fruits, other",manual,
+21421,"Groundnuts, shelled",,,,2552,Groundnuts,manual,
+21431.01,Orange juice,,,,2611,"Oranges, Mandarines",manual,"derived product, mapped to primary fruit item"
+21432,Grapefruit juice,,,,2613,Grapefruit and products,manual,"derived product, mapped to primary fruit item"
+21433,Pineapple juice,,,,2618,Pineapples and products,manual,"derived product, mapped to primary fruit item"
+21434,Grape juice,,,,2620,Grapes and products (excl wine),manual,"derived product, mapped to primary fruit item"
+21435.01,Apple juice,,,,2617,Apples and products,manual,"derived product, mapped to primary fruit item"
+21499.01,Mango pulp,,,,2625,"Fruits, other",manual,"derived product, mapped to primary fruit item"
+2161,Soya bean oil,,,,2571,Soyabean Oil,manual,
+21631.01,"Sunflower-seed oil, crude",,,,2573,Sunflowerseed Oil,manual,
+22241.01,Butter of Cow Milk,,,,2740,"Butter, Ghee",manual,
+22251.01,Cheese from Whole Cow Milk,,,,2848,Milk - Excluding Butter,manual,"cheese is inside FBS Milk - Excluding Butter (2848, not group 2948)"
+22251.01,Cheese from whole cow milk,,,,2848,Milk - Excluding Butter,manual,"cheese is inside FBS Milk - Excluding Butter (2848, not group 2948)"
+22290,Dairy products n.e.c.,,,,2848,Milk - Excluding Butter,manual,
+23110,Wheat and meslin flour,,,,2511,Wheat and products,manual,
+23120.03,Flour of Maize,,,,2514,Maize and products,manual,
+23120.07,Flour of buckwheat,,,,2520,"Cereals, other",manual,
+23120.09,Flour of triticale,,,,2520,"Cereals, other",manual,
+23140.04,Pot barley,,,,2513,Barley and products,manual,
+23140.08,Cereal preparations,,,,,,none,"Mixed cereal preparations, no single FBS item"
+23161.02,"Rice, Milled",,,,2807,Rice and products,manual,
+23161.02,"Rice, milled",,,,2807,Rice and products,manual,
+23162,Husked rice,,,,2807,Rice and products,manual,
+23170.01,Flour of cassava,,,,2532,Cassava and products,manual,
+23210.04,Sugar and syrups n.e.c.,,,,2543,"Sweeteners, Other",manual,
+23220.05,Starch of Potatoes,,,,2531,Potatoes and products,manual,
+23230.02,Tapioca of cassava,,,,2532,Cassava and products,manual,
+23511.02,"Cane sugar, non-centrifugal",,,,2541,Sugar non-centrifugal,manual,
+2351f,Raw cane or beet sugar (centrifugal only),,,,2542,Sugar (Raw Equivalent),manual,
+23520,Refined sugar,,,,2542,Sugar (Raw Equivalent),manual,
+23710,"Uncooked pasta, not stuffed or otherwise prepared",,,,2511,Wheat and products,manual,pasta is a wheat product
+23911,"Coffee, decaffeinated or roasted",,,,2630,Coffee and products,manual,
+23993.03,"Eggs, dried",,,,2744,Eggs,manual,
+24212.02,Wine,2655,Wine,exact_name,2655,Wine,exact,
+24320,"Malt, whether or not roasted",,,,2513,Barley and products,manual,malt counted under barley
+39120.04,Bran of Maize,,,,,,none,"Feed by-product, not an FBS food item"
+39170.01,Food wastes,,,,,,none,"Food waste, no FBS item"
