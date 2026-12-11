@@ -222,7 +222,7 @@ Create a new **Apache Hive** connection in DBeaver Desktop:
 | Member | Role | Key Responsibilities |
 | ----- | ----- | ----- |
 | **Mohammad** | Team Leader & Data Engineer (Ingestion) | Project management, PySpark Kafka producer, Bronze layer & repository maintenance |
-| **Amen** | Data Engineer (Silver Processing) | PySpark Silver layer transformations, year unpivoting & quarantine logic |
+| **Amen Saeed** | Data Engineer (Silver Processing) | PySpark Silver layer transformations, year unpivoting & quarantine logic |
 | **Abdelrahman** | Big Data & Infrastructure Engineer | Docker Compose Hadoop/Kafka cluster & Apache Airflow orchestration |
 | **Eyad** | Data Modeler & BI Developer | Gold Galaxy Schema modeling, Hive DDL & Streamlit analytics dashboard |
 | **Omar** | Quality Assurance & Documentation Lead | Pipeline reconciliation checks (`check_pipeline.py`), test reports & documentation |
